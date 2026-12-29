@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="بازی‌های نابینایان">
+  <title>بازی‌های نابینایان</title>
+  <rect width="512" height="512" rx="96" fill="#123a6d"/>
+  <circle cx="256" cy="256" r="190" fill="#1b5fae"/>
+  <!-- game controller -->
+  <path d="M150 205h212c48 0 84 38 90 88l5 42c3 26-17 46-42 42-16-3-30-13-42-27l-16-18H155l-16 18c-12 14-26 24-42 27-25 4-45-16-42-42l5-42c6-50 42-88 90-88z" fill="#ffffff"/>
+  <!-- d-pad -->
+  <path d="M150 248h24v-24h28v24h24v28h-24v24h-28v-24h-24z" fill="#123a6d"/>
+  <!-- buttons -->
+  <circle cx="345" cy="245" r="17" fill="#e63946"/>
+  <circle cx="385" cy="285" r="17" fill="#f4a261"/>
+  <circle cx="305" cy="285" r="17" fill="#2a9d8f"/>
+  <circle cx="345" cy="325" r="17" fill="#ffd166"/>
+  <!-- sound waves -->
+  <path d="M205 140a78 78 0 0 1 102 0" fill="none" stroke="#ffd166" stroke-width="22" stroke-linecap="round"/>
+  <path d="M168 108a128 128 0 0 1 176 0" fill="none" stroke="#7fd1f0" stroke-width="22" stroke-linecap="round"/>
+</svg>

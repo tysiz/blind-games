@@ -23,3 +23,9 @@ Download `blind-games.html` from this repository and open it in your phone or co
 Persian, English, Turkish, Azerbaijani and Arabic.
 
 طراحی شده توسط تایسیز | Designed by TAISIZ
+
+## لایسنس | License
+
+این برنامه تحت لایسنس GNU General Public License نسخه‌ی ۳ (GPL-3.0) منتشر شده است؛ متن کامل در فایل `LICENSE` است. طراحی شده توسط تایسیز.
+
+This program is released under the GNU General Public License v3.0 (GPL-3.0); see the `LICENSE` file. Designed by TAISIZ.
